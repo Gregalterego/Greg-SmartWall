@@ -1,0 +1,11 @@
+**/.pio/
+**/.venv/
+**/backup/
+**/*_local.h
+**/secrets.h
+**/.env*
+*.bin
+*.bin.gz
+*.pem
+*.key
+.DS_Store
