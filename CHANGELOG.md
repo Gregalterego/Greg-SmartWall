@@ -9,3 +9,9 @@
 - 3.6: Dynamic Outline weather engine, moving hollow clouds, wind gusts, rain intensity, snow, fog and rotating solar rays.
 
 This is a narrative history, not a complete archive of versioned binaries.
+
+## Source export • v3.6
+
+The v3.5 snapshot contains the calendar but lacks outlineClouds and outlineSun. The active v3.6 plugin adds these routines and clips weather sprites to the usable display area. The local build artifact matched the archived v360 binary byte for byte. Neither binary is distributed.
+
+The public build selects the five active translation units. Local identifiers, credentials and both coordinate uses move to settings.h. The unused weather certificate include, dormant static network settings and a filter for a nonexistent timing.cpp were removed. The mode 2 menu label now matches climateView(). No display algorithm was replaced.

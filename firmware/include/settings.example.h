@@ -1,0 +1,10 @@
+#pragma once
+#define WALL_OTA_PASSWORD "CHANGE-ME-BEFORE-FLASH"
+#define WALL_BAMBU_HOST "printer.invalid"
+#define WALL_BAMBU_SERIAL "EXAMPLE"
+#define WALL_BAMBU_CODE "00000000"
+#define WALL_BAMBU_FINGERPRINT "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+#define WALL_LAT "0.0"
+#define WALL_LON "0.0"
+#define WALL_HOSTNAME "example-panel"
+#define WALL_SETUP_SSID "Example-Setup"

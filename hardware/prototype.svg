@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" font-family="sans-serif" font-size="19" fill="#eff6ff">
+<title>Greg SmartWall • Prototype signal and supply map</title>
+<rect width="1000" height="530" fill="#0c1826"/>
+<text x="40" y="46" font-weight="bold" font-size="26">Greg SmartWall   /   ESP-12F → OBEGRÄNSAD</text>
+<g fill="#18354b" stroke="#54869b" stroke-width="2">
+<rect x="40" y="160" width="245" height="275" rx="12"/><rect x="715" y="160" width="245" height="275" rx="12"/>
+<rect x="336" y="327" width="328" height="62" rx="9" stroke-dasharray="6 4"/>
+</g>
+<g stroke="#62dbc8" stroke-width="3" fill="none">
+<path d="M285 234H715M285 273H715M285 312H715M285 358H336M664 358H715"/>
+<path stroke="#b1bac8" d="M285 415H715"/>
+<path stroke="#ffbf69" d="M162 115V160M837 115V160"/>
+</g>
+<g text-anchor="middle">
+<text x="162" y="100" fill="#ffbf69">USB A • clock board</text>
+<text x="837" y="100" fill="#ffbf69">USB B • panel</text>
+<text x="500" y="134" fill="#ffbf69">STPS30M80CT → ~4.4 V measured at panel</text>
+<text x="162" y="195" font-weight="bold">ESP8266</text><text x="837" y="195" font-weight="bold">16 × 16 • U1 removed</text>
+<text x="500" y="351">WIA76 (?) • 2 kΩ + 10 kΩ</text><text x="500" y="376" font-size="16">EN interface • topology unknown</text>
+</g>
+<g text-anchor="end"><text x="262" y="240">GPIO13</text><text x="262" y="279">GPIO14</text><text x="262" y="318">GPIO4</text><text x="262" y="364">GPIO16</text><text x="262" y="421">GND</text></g>
+<text x="738" y="240">DI</text><text x="738" y="279">CLK</text><text x="738" y="318">CLA</text><text x="738" y="364">EN</text><text x="738" y="421">GND</text>
+<text x="40" y="480" fill="#ffbf69">Prototype record only • 3.3 V logic margins unverified • separate USB supplies, common ground</text>
+<text x="40" y="507" font-size="16">Diode arrangement, transistor pinout and resistor placement are undocumented.</text>
+</svg>
