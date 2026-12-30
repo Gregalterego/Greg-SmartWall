@@ -1,0 +1,3 @@
+# Credits
+
+Special thanks to [ph1p and contributors](https://github.com/ph1p/ikea-led-obegraensad) for the original MIT-licensed IKEA lamp modification. Thanks also to [Open-Meteo](https://open-meteo.com/), [PlatformIO](https://platformio.org/), [ESP8266 Arduino](https://github.com/esp8266/Arduino), [ArduinoJson](https://arduinojson.org/), [PubSubClient](https://github.com/knolleary/pubsubclient), and [WiFiManager](https://github.com/tzapu/WiFiManager). Original upstream license notices must be retained when source is exported. Development and physical prototype by Gregalterego, with AI-assisted firmware development and documentation.
